@@ -8,11 +8,11 @@ The project demonstrates my practical interest in **financial modelling, investm
 
 ## Investment Case
 
-The model evaluates an external investment of **$50 million** in exchange for **15% equity** in the business. The assumptions provide a framework for assessing the relationship between invested capital, projected operating performance and investor ownership. fileciteturn11file3
+The model evaluates an external investment of **$50 million** in exchange for **15% equity** in the business. These assumptions provide a framework for assessing the relationship between invested capital, projected operating performance and investor ownership.
 
 ## Five-Year Financial Forecast
 
-The model's summary forecast covers five years and tracks revenue, cost of goods sold, gross profit, operating expenses and net profit. fileciteturn11file2
+The model's summary forecast covers five years and tracks revenue, cost of goods sold, gross profit, operating expenses and net profit.
 
 | Year | Revenue | COGS | Gross Profit | Operating Expenses | Net Profit |
 |---|---:|---:|---:|---:|---:|
@@ -30,7 +30,7 @@ I modelled a five-year operating forecast to assess how revenue growth flows thr
 
 ### 2. Investment Structure
 
-The model incorporates a **$50 million investment amount** and **15% equity offered**, creating a basis for analysing the investor's ownership position and potential return profile. fileciteturn11file3
+The model incorporates a **$50 million investment amount** and **15% equity offered**, creating a basis for analysing the investor's ownership position and potential return profile.
 
 ### 3. Financial Performance Analysis
 
@@ -46,7 +46,7 @@ The forecast allows an analyst to examine:
 
 ### 4. Investment Decision Support
 
-The model can be used as a starting point for assessing whether projected operating performance is sufficient to justify the proposed investment structure. It also provides a foundation for further work such as valuation, sensitivity analysis, investor return analysis and scenario modelling.
+The model provides a starting point for assessing whether projected operating performance is sufficient to justify the proposed investment structure. It also creates a foundation for further work such as valuation, sensitivity analysis, investor return analysis and scenario modelling.
 
 ## Skills Demonstrated
 
@@ -84,7 +84,3 @@ I approach financial modelling by first understanding the business and its comme
 ## Portfolio Disclaimer
 
 This is a portfolio project created to demonstrate financial modelling and investment-analysis skills. The figures are model assumptions and projections and should not be interpreted as audited financial statements, an independent valuation or investment advice.
-
-## Related Work
-
-See the main portfolio repository for additional financial modelling and analysis projects.
